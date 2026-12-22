@@ -28,6 +28,7 @@
           - restic
           - rclone
           - nodejs
+          - talosctl
         state: present
 
 - name: Install multiple applications
